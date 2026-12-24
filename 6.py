@@ -10,7 +10,7 @@ score=0
 
 print("Welcome,", name)
 print("A mysterious dark portal just appeared in the kingdom.")
-print("Every night, sound of creatures come out and disturb the villagers.")
+print("Every night, sounds of creatures coming from the portal disturb the villagers.")
 print("Who knows what might be lurking in there.")
 print("You have a limited amount of coins, food, and health.")
 print("Find what causes the noise and close the portal.")
@@ -35,6 +35,7 @@ elif answer=="2":
     print("The merchant calls you back and takes 50 coins from you.")
     coins= coins - 50
     print("Coins:", coins)
+    score=score-5
 elif answer=="3":
     print("The merchant thanks you and gives you a mysterious potion.")
     score = score+10
@@ -44,7 +45,7 @@ else:
 
 print("==== Hour 2 ====")
 print("Beyond the Portal")
-print("You walked and reached the portal entrance and you walk in.")
+print("You reach the portal entrance and walk inside.")
 print("The sky turns a gloomy shade of purple and huge glowing crystals float around you.")
 print("Suddenly, a strange creature steps out of the darkness")
 print("Its eyes glow red and scary, but it appears to be injured.")
@@ -96,7 +97,7 @@ print("1. Left")
 print("2. Right")
 answer=input("Which way do you choose?")
 if answer=="1":
-    print("You walk down the left path and discover a huge amount of treasure with many gold, jewelry, and rare stones.")
+    print("You walk down the left path and discover a huge amount of treasure including gold, jewelry, and rare stones.")
     print("You collect some of it and leave the rest to collect later.")
     coins=coins+500
     print("Coins:", coins)
@@ -104,7 +105,7 @@ if answer=="1":
 elif answer=="2":
     print("You walk down the right path and encounter a sleeping dragon guarding a big gem.")
     print("You quietly approach the gem but you accidentally step on the dragon's tail.")
-    print("The sleeping dragon wakes up and sees you and your companion.")
+    print("The sleeping dragon wakes up and sees you.")
     print("It starts to get ready to attack you.")
     if guardian==True:
         print("Suddenly, your companion jumps in front of you and draws out his sword to stab the dragon.")
@@ -112,6 +113,7 @@ elif answer=="2":
         print("You and your companion are still alive, but burned.")
         health=health-40
         guardianhealth=guardianhealth-40
+        score=score-20
         print("Health:", health)
         print("Companion Health:", guardianhealth)
     else:
@@ -166,7 +168,7 @@ print("The Crystal")
 print("You walk to the end of the village and discover a small room.")
 print("Inside the room, there is a big, glowing crystal.")
 if guardian==True:
-    print('Your companion then walked in front of you and said,"You have come so far, hero, but do you know what you are about to destroy?"')
+    print('Your companion steps in front of you and said,"You have come so far, hero, but do you know what you are about to destroy?"')
     print("I am the guardian of this crystal.")
     print("Long ago, I fought an evil creature in this land.")
     print("It took me weeks to seal the creature in that crystal.")
@@ -185,6 +187,7 @@ if guardian==True:
             print("You hit it and the crystal breaks.")
             print("The creature is freed and it destroys everything in its path.")
             health=health-50
+            score=score-20
             if health<=0:
                 print("Health:", health)
                 print("The creature destroys everything in the portal world.")
@@ -242,6 +245,7 @@ if guardian==True:
             print("You feel a surge of energy flowing through you.")
             print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
             print("In the end, the cracks were sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
+            score=score+50
             print("THE END")
         else:
             print("Together, you and the guardian tried to seal the cracks of the crystal but failed miserably.")
@@ -254,7 +258,8 @@ if guardian==True:
             print("Then the guardian begins an enchantment that would transfer the force of a guardian to you.")
             print("You feel a surge of energy flowing through you.")
             print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
-            print("In the end, the crack was sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
+            print("In the end, the cracks were sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
+            score=score+50
             print("THE END")
     else:
         print("Answer invalid!")
@@ -274,4 +279,45 @@ else:
     print("1. Break the crystal")
     print("2. Touch the crystal")
     print("3. Take the creature's deal")
-    answer=input('Creature: So... will you help me?")
+    answer=input('Creature: "So... will you help me?"')
+    if answer=="1":
+        print("You strike the crystal with all your strength.")
+        print("The crystal shatters into pieces and a strange liquid starts flowing out.")
+        print('Creature: "At last... I'm free!"')
+        print('Creature: "And now nothing can stop me from destroying this world!"')
+        print(f"{name}: But what about your promise? My power, my wealth, you promised me!")         
+        print("At that moment, you suddenly realized that it was all a lie.")
+        print("The creature went on and destroyed everything in the portal world")         
+        score=score-20
+        health=health-50
+        if health<=0:
+            print("Health:", health)
+            print("You didn't survive.")
+            print("GAME OVER...")
+        else:
+            print("Health:", health)
+            print("You barely manage to escape through the portal.")
+            print("Luckily, you survived.")
+            print("But it is coming for your world next; your world is doomed.")
+            print("GAME OVER...")
+    elif answer=="2":
+        print("You step forward and touch the crystal.")
+        print("The room disappears and a picture starts forming in your mind.")
+        print("An army general leading his army to battle.")
+        print("You watch as the battle ends in defeat.")
+        print("The army general returns with some of his surviving soldiers to their kingdom.")
+        print('Army General: "I brought you many victories and the one time I failed to keep my promise you turn against me?"')
+        print("The army general was imprisoned in a crystal forever to pay for their defeat.")
+        print("A machine was hidden in the walls of the room the crystal was in to run a strange liquid into the crystal.")
+        print("The liquid would strengthen the crystal and prevent it from breaking easily.")
+        print("The vision stops. You return to the same room holding the crystal.")
+        print("You find the machine hidden in the wall. A generator hums quietly inside it.")
+        print("The machine is still in perfect condition.")
+        print("You decide to leave the creature imprisoned.")
+        print("You turn away from the crystal and walk through the crystal.")
+        print("You return to the village in the busy market.")
+        print("A villager came up to you asking about the noise.")
+        print('Villager: "So what was the noise in the portal?"')
+        print(f"{name}: Just a machine doing its job. Nothing to worry about anymore.")
+        score=score+30
+        print("THE END")
