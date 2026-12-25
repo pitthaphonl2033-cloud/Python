@@ -352,3 +352,39 @@ else:
         print("You have been tricked.")
         score=score+20
         print("THE END.")
+print("===============")
+print("  Game Report")
+print("===============")
+print()
+print("Hero name:", name)
+print()
+print("--- Final Resources ---")
+print("Coins:", coins)
+print("Food:", food)
+print("Health:", health)
+print()
+print("Score:", score)
+if score>=130:
+    print("Spectacular!")
+    print("The king's best hero!")
+    print("You would be remembered as a true hero for generations to come!")
+    print("Have you ever chose a bad decision before?")
+elif score>=100:
+    print("Great Job!")
+    print("A Worthy Hero")
+    print("The king would definetly reward you for your decisions and score.")
+elif score>=70:
+    print("A Trusted Adventurer")
+    print("Capable of making good decisions.")
+    print("I wonder what would happen if you start making bad ones...")
+elif score>=55:
+    print("A Worthy Effort...")
+    print("You actually made decent decisions!")
+    print("It wouldn't hurt to try get a better score, right?")
+elif score>=-10:
+    print("The kingdom will remember your questionable decisions.")
+    print("Your choices really matter!")
+elif score<=-15:
+    print("Seriously?")
+    print("The kingdom put their trust on this hero with a negative score?")
+    print("Try better next time...")
