@@ -27,6 +27,10 @@ print("1. Apologize and quickly walk away")
 print("2. Walk away")
 print("3. Apologize and offer to carry his things")
 answer=input("Choose 1, 2, or 3")
+while answer not in ["1", "2", "3"]:
+    print("Invalid Answer! Please Try Again.")
+    answer=input("Choose 1, 2, or 3")
+    
 potion = False
 if answer=="1":
     print("The merchant looks at you angrily while you walk away.")
@@ -40,8 +44,6 @@ elif answer=="3":
     print('Merchant: "Thank you for helping me! I will give you this potion as a reward."')
     score = score+10
     potion = True
-else:
-    print("Answer invalid!")
 
 print("==== Hour 2 ====")
 print("Beyond the Portal")
@@ -56,6 +58,9 @@ print("2. Give the creature 1 food")
 print("3. Use the mysterious potion")
 print("4. Ignore the creature and continue")
 answer=input("Choose 1, 2, 3, or 4.")
+while answer not in ["1", "2", "3", "4"]:
+    print("Invalid Answer! Please Try Again.")
+    answer=input("Choose 1, 2, 3, or 4.")
 guardian = False
 if answer=="1":
     print("The creature fights back!")
@@ -85,8 +90,6 @@ elif answer=="3":
 elif answer=="4":
     print("You walk away and ignore the creature.")
     print("You hear a strange growl behind you as you walk away.")
-else:
-    print("Answer invalid!")
 
 print("==== Hour 3 ====")
 print("The Cave")
@@ -95,7 +98,11 @@ print("You continue walking inside.")
 print("There are two paths inside the cave.")
 print("1. Left")
 print("2. Right")
-answer=input("Which way do you choose?")
+answer=input("Which way do you choose?") 
+while answer not in ["1", "2"]:
+    print("Invalid Answer! Please Try Again.")
+    answer=input("Which way do you choose? Press 1 or 2.")
+    
 if answer=="1":
     print("You walk down the left path and discover a huge amount of treasure including gold, jewelry, and rare stones.")
     print("You collect some of it and leave the rest to collect later.")
@@ -122,8 +129,6 @@ elif answer=="2":
         health=health-40
         print("Health:", health)
         score=score-20
-else:
-    print("Answer invalid!")
 
 print("==== Hour 4 ====")
 print("The Strange Noise")
@@ -134,6 +139,10 @@ print("1. Enter the cottage")
 print("2. Continue walking")
 print("3. Buy supplies from a shop.")
 answer=input("What will you do?")
+while answer not in ["1","2", "3"]:
+    print("Invalid Answer! Please Try Again.")
+    answer=input("What will you do? Press 1, 2, or 3.")
+    
 magicalpotion=False
 sword=False
 if answer=="1":
@@ -160,8 +169,6 @@ elif answer=="3":
     magicalpotion = True
     sword=True
     score=score+15
-else:
-    print("Answer invalid!")
 
 print("==== Hour 5 ====")
 print("The Crystal")
@@ -182,6 +189,10 @@ if guardian==True:
     print("2. Touch the crystal")
     print("3. Repair the crystal")
     answer=input(f'Guardian: "What is your choice, {name}?"')
+    while answer not in ["1", "2", "3"]:
+        print("Invalid Answer! Please Try Again.")
+        answer=input(f'Guardian: "What is your choice, {name}?" Press 1, 2, or 3.')
+        
     if answer=="1":
         if sword==True:
             print("You jump and raise your sword to hit the crystal.")
@@ -262,8 +273,6 @@ if guardian==True:
             print("In the end, the cracks were sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
             score=score+50
             print("THE END")
-    else:
-        print("Answer invalid!")
 else:
     print("You slowly approach the crystal.")
     print("Suddenly, a strange voice echoes through the room.")
@@ -281,6 +290,9 @@ else:
     print("2. Touch the crystal")
     print("3. Take the creature's deal")
     answer=input('Creature: "So... will you help me?"')
+    while answer not in ["1", "2", "3"]:
+        print("Invalid Answer! Please Try Again.")
+        answer=input('Creature: "So... will you help me?" Press 1, 2, or 3.')
     if answer=="1":
         print("You strike the crystal with all your strength.")
         print("The crystal shatters into pieces and a strange liquid starts flowing out.")
