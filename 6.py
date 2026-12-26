@@ -66,7 +66,7 @@ if answer=="1":
     print("The creature fights back!")
     health= health-30
     print("Health:", health)
-    score=score-5
+    score=score-10
 elif answer=="2":
     print("The creature accepts your food and trusts you.")
     print("The creature decides to join your adventure.")
@@ -90,6 +90,7 @@ elif answer=="3":
 elif answer=="4":
     print("You walk away and ignore the creature.")
     print("You hear a strange growl behind you as you walk away.")
+    score=score-10
 
 print("==== Hour 3 ====")
 print("The Cave")
@@ -148,7 +149,7 @@ sword=False
 if answer=="1":
     print("You discover an old villager inside.")
     print('Old Villager: "There is a crystal at the end of this village."')
-    print('Old Villager: "The crystal is the cause of all the noises you've been hearing."')
+    print("""Old Villager: "The crystal is the cause of all the noises you've been hearing.""")
     print("The old villager gives you a health potion for the journey.")
     health=min(health+20, 100)
     print("Health:", health)
@@ -157,6 +158,7 @@ if answer=="1":
 elif answer=="2":
     print("You decide not to enter the cottage.")
     print("You continue your journey to the end of the village.")
+    score=score-5
 elif answer=="3":
     print("You find a nearby shop in the village.")
     print("You find a shopkeeper inside.")
@@ -252,7 +254,7 @@ if guardian==True:
             print('Guardian: "How?"')
             print(f'{name}: "I can become the new guardian and then with my new power, I can seal the cracks better than you did."')
             print('Guardian: "But you will be stuck here forever."')
-            print(f'{name}: "I'll do it, for you, for all of the people."')
+            print(f"""{name}: "I'll do it, for you, for all of the people." """)
             print("Then the guardian begins an enchantment that would transfer the guardian's power to you.")
             print("You feel a surge of energy flowing through you.")
             print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
@@ -266,7 +268,7 @@ if guardian==True:
             print('Guardian: "How?"')
             print(f'{name}: "I can become the new guardian and then with my new power, I can seal the cracks better than you did."')
             print('Guardian: "But you will be stuck here forever."')
-            print(f'{name}: "I'll do it, for you, for all of the people."')
+            print(f"""{name}: "I'll do it, for you, for all of the people." """)
             print("Then the guardian begins an enchantment that would transfer the guardian's power to you.")
             print("You feel a surge of energy flowing through you.")
             print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
@@ -296,7 +298,7 @@ else:
     if answer=="1":
         print("You strike the crystal with all your strength.")
         print("The crystal shatters into pieces and a strange liquid starts flowing out.")
-        print('Creature: "At last... I'm free!"')
+        print("""Creature: "At last... I'm free!" """)
         print('Creature: "And now nothing can stop me from destroying this world!"')
         print(f'{name}: "But what about your promise? My power, my wealth, you promised me!"')         
         print("At that moment, you suddenly realized that it was all a lie.")
@@ -340,7 +342,7 @@ else:
         print("You decide to trust the creature.")
         print("You strike the crystal with all your strength.")
         print("The crystal shatters into pieces and a strange liquid flows out.")
-        print('Creature: "At last... I'm free!"')
+        print("""Creature: "At last... I'm free!" """)
         print(f'Creature: "Thank you, {name}. I will never forget your kindness."')
         print('Creature: "Return to Erdwyn, your world, and wait for me. I shall follow you soon."')
         print('Creature: "I promise I will return with unimaginable wealth and power for you."')
@@ -366,7 +368,7 @@ print()
 print("Score:", score)
 if score>=130:
     print("Spectacular!")
-    print("The king's best hero!")
+    print("The King's Best Hero")
     print("You would be remembered as a true hero for generations to come!")
     print("Have you ever chose a bad decision before?")
 elif score>=100:
