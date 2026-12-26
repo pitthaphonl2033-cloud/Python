@@ -253,29 +253,29 @@ def start_game():
                 print("The crystal started forming cracks again.")
                 print(f'{name}: "I know what I need to do to stop this crystal from breaking."')
                 print('Guardian: "How?"')
-            print(f'{name}: "I can become the new guardian and then with my new power, I can seal the cracks better than you did."')
-            print('Guardian: "But you will be stuck here forever."')
-            print(f"""{name}: "I'll do it, for you, for all of the people." """)
-            print("Then the guardian begins an enchantment that would transfer the guardian's power to you.")
-            print("You feel a surge of energy flowing through you.")
-            print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
-            print("In the end, the cracks were sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
-            score=score+50
-            print("THE END")
-        else:
-            print("Together, you and the guardian tried to seal the cracks of the crystal but failed miserably.")
-            print("The crystal started forming more cracks.")
-            print(f'{name}: "I know what I need to do to stop this crystal from breaking."')
-            print('Guardian: "How?"')
-            print(f'{name}: "I can become the new guardian and then with my new power, I can seal the cracks better than you did."')
-            print('Guardian: "But you will be stuck here forever."')
-            print(f"""{name}: "I'll do it, for you, for all of the people." """)
-            print("Then the guardian begins an enchantment that would transfer the guardian's power to you.")
-            print("You feel a surge of energy flowing through you.")
-            print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
-            print("In the end, the cracks were sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
-            score=score+50
-            print("THE END")
+                print(f'{name}: "I can become the new guardian and then with my new power, I can seal the cracks better than you did."')
+                print('Guardian: "But you will be stuck here forever."')
+                print(f"""{name}: "I'll do it, for you, for all of the people." """)
+                print("Then the guardian begins an enchantment that would transfer the guardian's power to you.")
+                print("You feel a surge of energy flowing through you.")
+                print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
+                print("In the end, the cracks were sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
+                score=score+50
+                print("THE END")
+            else:
+                print("Together, you and the guardian tried to seal the cracks of the crystal but failed miserably.")
+                print("The crystal started forming more cracks.")
+                print(f'{name}: "I know what I need to do to stop this crystal from breaking."')
+                print('Guardian: "How?"')
+                print(f'{name}: "I can become the new guardian and then with my new power, I can seal the cracks better than you did."')
+                print('Guardian: "But you will be stuck here forever."')
+                print(f"""{name}: "I'll do it, for you, for all of the people." """)
+                print("Then the guardian begins an enchantment that would transfer the guardian's power to you.")
+                print("You feel a surge of energy flowing through you.")
+                print("When the guardian finishes the enchantment, you begin channeling energy and seal the cracks.")
+                print("In the end, the cracks were sealed, the room stopped shaking, the creature remains sealed forever, and you become a hero that will not be forgotten.")
+                score=score+50
+                print("THE END")
     else:
         print("You slowly approach the crystal.")
         print("Suddenly, a strange voice echoes through the room.")
@@ -356,7 +356,7 @@ def start_game():
             score=score+20
             print("THE END.")
     print("===============")
-    print("  Game Report")
+    print("  Game Report")        
     print("===============")
     print()
     print("Hero name:", name)
@@ -370,16 +370,16 @@ def start_game():
     if score>=130:
         print("Spectacular!")
         print("The King's Best Hero")
-        print("You would be remembered as a true hero for generations to come!")
+        print("You would be remembered as a true hero for generations to come!")           
         print("Have you ever chose a bad decision before?")
     elif score>=100:
         print("Great Job!")
-        print("A Worthy Hero")
+        print("A Worthy Hero")          
         print("The king would definetly reward you for your decisions and score.")
     elif score>=70:
         print("A Trusted Adventurer")
-        print("Capable of making good decisions.")
-        print("I wonder what would happen if you start making bad ones...")
+        print("Capable of making good decisions.")            
+        print("I wonder what would happen if you start making bad ones...")        
     elif score>=55:
         print("A Worthy Effort...")
         print("You actually made decent decisions!")
@@ -391,3 +391,14 @@ def start_game():
         print("Seriously?")
         print("The kingdom put their trust on this hero with a negative score?")
         print("Try better next time...")
+
+
+while True:
+    start_game()
+    replay=input("Would you like to play again? (Yes/No)").lower()
+    while replay not in ["yes", "no"]:
+        print("Invalid Answer! Please type yes/no.")
+        replay=input("Would you like to play again? (Yes/No)").lower()
+    if replay=="no":
+        print("Thanks for playing!")
+        break
